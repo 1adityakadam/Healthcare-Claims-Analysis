@@ -1,5 +1,10 @@
 # Healthcare Claims Analysis
 
+<img src="https://github.com/1adityakadam/Healthcare-Claims-Analysis/blob/main/dashboards/Dashboard-Images/Page%201%20-%20Claims%20Overview.png"></img>
+<img src="https://github.com/1adityakadam/Healthcare-Claims-Analysis/blob/main/dashboards/Dashboard-Images/Page%202%20-%20%20Provider%20Analysis.png"></src>
+<img src="https://github.com/1adityakadam/Healthcare-Claims-Analysis/blob/main/dashboards/Dashboard-Images/Page%203%20-%20Demographic%20Insights.png"></src>
+<img src="https://github.com/1adityakadam/Healthcare-Claims-Analysis/blob/main/dashboards/Dashboard-Images/Page%204%20-%20%20Trends%20Over%20Time.png"></src>
+
 ## Project Description
 
 A healthcare claims management company wants to understand where its reimbursement money goes and which areas deserve closer review. This project analyzes 135,392 inpatient and outpatient claims from late 2008 through 2009, along with 63,968 beneficiaries and 1,353 healthcare providers.
