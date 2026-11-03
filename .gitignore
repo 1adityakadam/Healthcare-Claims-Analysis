@@ -1,0 +1,12 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Extracted copy of the raw data
+Data/Raw-Dataset/
